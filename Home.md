@@ -9,4 +9,13 @@ Status: Operational
 ###
 #Menu
 The plugin uses a simple html javascript dropbox menu that can be easealy edited.
-Edit menu.html for working on the main frame menu,
+Edit menu.html for working on the main frame menu.
+
+###
+
+Chrome Store
+
+Install App: https://chrome.google.com/webstore/detail/the-venus-project/ejpjignnjkfcmblnjmjdbhhlecmfkhjo
+Poject Home Page: http://www.futuragora.pt/projetos/projecto-venus-the-venus-project/the-venus-project-google-chrome-plugin/
+
+Colaborate at: https://github.com/roltel/the-venus-project-chrome-plugin
